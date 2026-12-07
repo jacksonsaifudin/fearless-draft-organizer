@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fearless Draft Organizer — Cloud9 x JetBrains</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Fearless Draft Organizer</h1>
+  <p class="sub">League of Legends &middot; Category 2 — Modular Draft Organizer for Fearless Draft series</p>
+  <div class="series-bar">
+    <label>Format:
+      <select id="formatSelect">
+        <option value="bo3">Best of 3</option>
+        <option value="bo5" selected>Best of 5</option>
+      </select>
+    </label>
+    <div id="gameTabs" class="tabs"></div>
+    <button id="undoBtn" type="button">Undo step</button>
+    <button id="resetGameBtn" type="button">Reset game</button>
+    <button id="resetBtn" type="button">Reset series</button>
+  </div>
+  <div class="series-bar">
+    <button id="exportBtn" type="button">Export series (JSON)</button>
+    <label class="import-label">Import series (JSON)
+      <input id="importFile" type="file" accept="application/json,.json" hidden>
+    </label>
+    <span id="saveInfo" class="pool-info"></span>
+  </div>
+  <p id="turnInfo" class="turn"></p>
+</header>
+<main>
+  <section class="board">
+    <div class="team blue">
+      <h2>Blue side</h2>
+      <h3>Picks</h3><div id="bluePicks" class="slots"></div>
+      <h3>Bans</h3><div id="blueBans" class="slots small"></div>
+    </div>
+    <div class="team red">
+      <h2>Red side</h2>
+      <h3>Picks</h3><div id="redPicks" class="slots"></div>
+      <h3>Bans</h3><div id="redBans" class="slots small"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="pool-head">
+      <h2>Champion pool</h2>
+      <select id="roleFilter">
+        <option value="">All roles</option><option>Top</option><option>Jungle</option>
+        <option>Mid</option><option>ADC</option><option>Support</option>
+      </select>
+      <input id="searchBox" type="search" placeholder="Search champion…">
+      <label class="whatif-toggle"><input id="whatIfToggle" type="checkbox"> What-If mode</label>
+      <span id="poolInfo" class="pool-info"></span>
+    </div>
+    <div id="whatIfPanel" class="whatif" hidden>
+      <p><strong>What-If Simulator</strong> — click champions to sketch hypothetical
+      <em>picks</em> for this game and see what the next game loses. The real series is never changed.</p>
+      <p id="whatIfList"></p>
+      <p id="whatIfResult"></p>
+      <button id="whatIfUndoBtn" type="button">Undo what-if pick</button>
+      <button id="whatIfClearBtn" type="button">Clear what-if</button>
+    </div>
+    <div id="pool" class="pool"></div>
+    <p class="legend">Greyed with a lock = picked in an earlier game of this series (Fearless lockout, both teams). Bans never carry over.</p>
+  </section>
+
+  <section>
+    <h2>Pool scarcity — next game</h2>
+    <p class="legend">Champions still available per role for the next game, after this game's picks lock.
+    One focused game can remove up to 7 champions from a single role (2 picks + 5 targeted bans):
+    <span class="badge yellow">≤10 thin</span> <span class="badge red">≤6 scarce</span> <span class="badge critical">&lt;2 cannot fill both teams</span></p>
+    <table id="scarcityTable" class="scarcity"></table>
+    <p id="scarcityAlerts"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
