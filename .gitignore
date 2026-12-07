@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.DS_Store
+# NOTE: .idea/ is intentionally NOT ignored — the JetBrains project
+# configuration is committed as evidence of the IDE workflow.

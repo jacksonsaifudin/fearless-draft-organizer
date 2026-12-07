@@ -1,0 +1,1 @@
+{"description":"Modular Draft Organizer for League of Legends Fearless Draft series (Cloud9 x JetBrains Hackathon, Category 2)","engines":{"node":">=18"},"license":"MIT","name":"fearless-draft-organizer","private":true,"scripts":{"start":"node server.js","test":"node --test test/smoke.test.js test/features.test.js"},"type":"commonjs","version":"0.2.0"}
