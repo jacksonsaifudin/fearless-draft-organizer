@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "aatrox",
+  "name": "Aatrox",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "ahri",
+  "name": "Ahri",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "akali",
+  "name": "Akali",
+  "roles": [
+   "Mid",
+   "Top"
+  ]
+ },
+ {
+  "id": "akshan",
+  "name": "Akshan",
+  "roles": [
+   "Mid",
+   "Top"
+  ]
+ },
+ {
+  "id": "alistar",
+  "name": "Alistar",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "ambessa",
+  "name": "Ambessa",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "amumu",
+  "name": "Amumu",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "anivia",
+  "name": "Anivia",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "annie",
+  "name": "Annie",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "aphelios",
+  "name": "Aphelios",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "ashe",
+  "name": "Ashe",
+  "roles": [
+   "ADC",
+   "Support"
+  ]
+ },
+ {
+  "id": "aurelionsol",
+  "name": "Aurelion Sol",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "aurora",
+  "name": "Aurora",
+  "roles": [
+   "Mid",
+   "Top"
+  ]
+ },
+ {
+  "id": "azir",
+  "name": "Azir",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "bard",
+  "name": "Bard",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "belveth",
+  "name": "Bel'Veth",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "blitzcrank",
+  "name": "Blitzcrank",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "brand",
+  "name": "Brand",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "braum",
+  "name": "Braum",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "briar",
+  "name": "Briar",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "caitlyn",
+  "name": "Caitlyn",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "camille",
+  "name": "Camille",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "cassiopeia",
+  "name": "Cassiopeia",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "chogath",
+  "name": "Cho'Gath",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "corki",
+  "name": "Corki",
+  "roles": [
+   "Mid",
+   "ADC"
+  ]
+ },
+ {
+  "id": "darius",
+  "name": "Darius",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "diana",
+  "name": "Diana",
+  "roles": [
+   "Jungle",
+   "Mid"
+  ]
+ },
+ {
+  "id": "draven",
+  "name": "Draven",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "drmundo",
+  "name": "Dr. Mundo",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "ekko",
+  "name": "Ekko",
+  "roles": [
+   "Jungle",
+   "Mid"
+  ]
+ },
+ {
+  "id": "elise",
+  "name": "Elise",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "evelynn",
+  "name": "Evelynn",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "ezreal",
+  "name": "Ezreal",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "fiddlesticks",
+  "name": "Fiddlesticks",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "fiora",
+  "name": "Fiora",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "fizz",
+  "name": "Fizz",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "galio",
+  "name": "Galio",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "gangplank",
+  "name": "Gangplank",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "garen",
+  "name": "Garen",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "gnar",
+  "name": "Gnar",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "gragas",
+  "name": "Gragas",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "graves",
+  "name": "Graves",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "gwen",
+  "name": "Gwen",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "hecarim",
+  "name": "Hecarim",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "heimerdinger",
+  "name": "Heimerdinger",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "hwei",
+  "name": "Hwei",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "illaoi",
+  "name": "Illaoi",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "irelia",
+  "name": "Irelia",
+  "roles": [
+   "Top",
+   "Mid"
+  ]
+ },
+ {
+  "id": "ivern",
+  "name": "Ivern",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "janna",
+  "name": "Janna",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "jarvaniv",
+  "name": "Jarvan IV",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "jax",
+  "name": "Jax",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "jayce",
+  "name": "Jayce",
+  "roles": [
+   "Top",
+   "Mid"
+  ]
+ },
+ {
+  "id": "jhin",
+  "name": "Jhin",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "jinx",
+  "name": "Jinx",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "kaisa",
+  "name": "Kai'Sa",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "kalista",
+  "name": "Kalista",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "karma",
+  "name": "Karma",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "karthus",
+  "name": "Karthus",
+  "roles": [
+   "Jungle",
+   "Mid"
+  ]
+ },
+ {
+  "id": "kassadin",
+  "name": "Kassadin",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "katarina",
+  "name": "Katarina",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "kayle",
+  "name": "Kayle",
+  "roles": [
+   "Top",
+   "Mid"
+  ]
+ },
+ {
+  "id": "kayn",
+  "name": "Kayn",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "kennen",
+  "name": "Kennen",
+  "roles": [
+   "Top",
+   "Mid"
+  ]
+ },
+ {
+  "id": "khazix",
+  "name": "Kha'Zix",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "kindred",
+  "name": "Kindred",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "kled",
+  "name": "Kled",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "kogmaw",
+  "name": "Kog'Maw",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "ksante",
+  "name": "K'Sante",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "leblanc",
+  "name": "LeBlanc",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "leesin",
+  "name": "Lee Sin",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "leona",
+  "name": "Leona",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "lillia",
+  "name": "Lillia",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "lissandra",
+  "name": "Lissandra",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "locke",
+  "name": "Locke",
+  "roles": [
+   "Mid"
+  ],
+  "roleConfidence": "unverified"
+ },
+ {
+  "id": "lucian",
+  "name": "Lucian",
+  "roles": [
+   "ADC",
+   "Mid"
+  ]
+ },
+ {
+  "id": "lulu",
+  "name": "Lulu",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "lux",
+  "name": "Lux",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "malphite",
+  "name": "Malphite",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "malzahar",
+  "name": "Malzahar",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "maokai",
+  "name": "Maokai",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "masteryi",
+  "name": "Master Yi",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "mel",
+  "name": "Mel",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "milio",
+  "name": "Milio",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "missfortune",
+  "name": "Miss Fortune",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "wukong",
+  "name": "Wukong",
+  "roles": [
+   "Jungle",
+   "Top"
+  ]
+ },
+ {
+  "id": "mordekaiser",
+  "name": "Mordekaiser",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "morgana",
+  "name": "Morgana",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "naafiri",
+  "name": "Naafiri",
+  "roles": [
+   "Mid",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "nami",
+  "name": "Nami",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "nasus",
+  "name": "Nasus",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "nautilus",
+  "name": "Nautilus",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "neeko",
+  "name": "Neeko",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "nidalee",
+  "name": "Nidalee",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "nilah",
+  "name": "Nilah",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "nocturne",
+  "name": "Nocturne",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "nunu",
+  "name": "Nunu & Willump",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "olaf",
+  "name": "Olaf",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "orianna",
+  "name": "Orianna",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "ornn",
+  "name": "Ornn",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "pantheon",
+  "name": "Pantheon",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "poppy",
+  "name": "Poppy",
+  "roles": [
+   "Top",
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "pyke",
+  "name": "Pyke",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "qiyana",
+  "name": "Qiyana",
+  "roles": [
+   "Mid",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "quinn",
+  "name": "Quinn",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "rakan",
+  "name": "Rakan",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "rammus",
+  "name": "Rammus",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "reksai",
+  "name": "Rek'Sai",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "rell",
+  "name": "Rell",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "renata",
+  "name": "Renata Glasc",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "renekton",
+  "name": "Renekton",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "rengar",
+  "name": "Rengar",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "riven",
+  "name": "Riven",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "rumble",
+  "name": "Rumble",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "ryze",
+  "name": "Ryze",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "samira",
+  "name": "Samira",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "sejuani",
+  "name": "Sejuani",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "senna",
+  "name": "Senna",
+  "roles": [
+   "Support",
+   "ADC"
+  ]
+ },
+ {
+  "id": "seraphine",
+  "name": "Seraphine",
+  "roles": [
+   "Support",
+   "Mid"
+  ]
+ },
+ {
+  "id": "sett",
+  "name": "Sett",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "shaco",
+  "name": "Shaco",
+  "roles": [
+   "Jungle",
+   "Support"
+  ]
+ },
+ {
+  "id": "shen",
+  "name": "Shen",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "shyvana",
+  "name": "Shyvana",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "singed",
+  "name": "Singed",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "sion",
+  "name": "Sion",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "sivir",
+  "name": "Sivir",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "skarner",
+  "name": "Skarner",
+  "roles": [
+   "Jungle",
+   "Top"
+  ]
+ },
+ {
+  "id": "smolder",
+  "name": "Smolder",
+  "roles": [
+   "ADC",
+   "Mid"
+  ]
+ },
+ {
+  "id": "sona",
+  "name": "Sona",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "soraka",
+  "name": "Soraka",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "swain",
+  "name": "Swain",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "sylas",
+  "name": "Sylas",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "syndra",
+  "name": "Syndra",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "tahmkench",
+  "name": "Tahm Kench",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "taliyah",
+  "name": "Taliyah",
+  "roles": [
+   "Mid",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "talon",
+  "name": "Talon",
+  "roles": [
+   "Mid",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "taric",
+  "name": "Taric",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "teemo",
+  "name": "Teemo",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "thresh",
+  "name": "Thresh",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "tristana",
+  "name": "Tristana",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "trundle",
+  "name": "Trundle",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "tryndamere",
+  "name": "Tryndamere",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "twistedfate",
+  "name": "Twisted Fate",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "twitch",
+  "name": "Twitch",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "udyr",
+  "name": "Udyr",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "urgot",
+  "name": "Urgot",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "varus",
+  "name": "Varus",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "vayne",
+  "name": "Vayne",
+  "roles": [
+   "ADC",
+   "Top"
+  ]
+ },
+ {
+  "id": "veigar",
+  "name": "Veigar",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "velkoz",
+  "name": "Vel'Koz",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "vex",
+  "name": "Vex",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "vi",
+  "name": "Vi",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "viego",
+  "name": "Viego",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "viktor",
+  "name": "Viktor",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "vladimir",
+  "name": "Vladimir",
+  "roles": [
+   "Top",
+   "Mid"
+  ]
+ },
+ {
+  "id": "volibear",
+  "name": "Volibear",
+  "roles": [
+   "Top",
+   "Jungle"
+  ]
+ },
+ {
+  "id": "warwick",
+  "name": "Warwick",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "xayah",
+  "name": "Xayah",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "xerath",
+  "name": "Xerath",
+  "roles": [
+   "Mid",
+   "Support"
+  ]
+ },
+ {
+  "id": "xinzhao",
+  "name": "Xin Zhao",
+  "roles": [
+   "Jungle"
+  ]
+ },
+ {
+  "id": "yasuo",
+  "name": "Yasuo",
+  "roles": [
+   "Mid",
+   "Top"
+  ]
+ },
+ {
+  "id": "yone",
+  "name": "Yone",
+  "roles": [
+   "Mid",
+   "Top"
+  ]
+ },
+ {
+  "id": "yorick",
+  "name": "Yorick",
+  "roles": [
+   "Top"
+  ]
+ },
+ {
+  "id": "yunara",
+  "name": "Yunara",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "yuumi",
+  "name": "Yuumi",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "zaahen",
+  "name": "Zaahen",
+  "roles": [
+   "Top"
+  ],
+  "roleConfidence": "unverified"
+ },
+ {
+  "id": "zac",
+  "name": "Zac",
+  "roles": [
+   "Jungle",
+   "Top"
+  ]
+ },
+ {
+  "id": "zed",
+  "name": "Zed",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "zeri",
+  "name": "Zeri",
+  "roles": [
+   "ADC"
+  ]
+ },
+ {
+  "id": "ziggs",
+  "name": "Ziggs",
+  "roles": [
+   "Mid",
+   "ADC"
+  ]
+ },
+ {
+  "id": "zilean",
+  "name": "Zilean",
+  "roles": [
+   "Support"
+  ]
+ },
+ {
+  "id": "zoe",
+  "name": "Zoe",
+  "roles": [
+   "Mid"
+  ]
+ },
+ {
+  "id": "zyra",
+  "name": "Zyra",
+  "roles": [
+   "Support",
+   "Jungle"
+  ]
+ }
+]
